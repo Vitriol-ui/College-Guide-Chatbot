@@ -9,18 +9,15 @@ from werkzeug.middleware.proxy_fix import ProxyFix
 from chatbot import get_answer
 
 app = Flask(__name__)
-MAX_LENGTH = 500  # longest question we accept
-MAX_HISTORY = 8  # questions we look at (the page sends at most 8)
-app.config["MAX_CONTENT_LENGTH"] = 16 * 1024  # largest request (16 KB)
+MAX_LENGTH = 500  
+MAX_HISTORY = 8 
+app.config["MAX_CONTENT_LENGTH"] = 16 * 1024 
 
-# Trust X-Forwarded-For only when you say there is a proxy in front.
-# Otherwise anyone could send that header and fake their IP address.
 if os.environ.get("TRUST_PROXY") == "1":
     app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1)
 limiter = Limiter(get_remote_address, app=app, storage_uri="memory://")
 
 
-# Tell the browser to only load files from this site and not to frame it
 @app.after_request
 def security_headers(response):
     response.headers["Content-Security-Policy"] = (
@@ -36,11 +33,9 @@ def security_headers(response):
 def not_found(error):
     return jsonify({"error": "Page not found."}), 404
 
-
 @app.errorhandler(405)
 def wrong_method(error):
     return jsonify({"error": "That request method is not allowed."}), 405
-
 
 @app.errorhandler(500)
 def server_error(error):
@@ -65,15 +60,13 @@ def home():
 @app.route("/api/chat", methods=["POST"])
 @limiter.limit("45 per minute")
 def chat():
-    # The frontend sends: {"messages": [{"role": "user", "content": "..."}]}
     try:
         data = request.get_json(silent=True)
-    except RecursionError:  # JSON nested thousands of levels deep
+    except RecursionError: 
         data = None
     if not isinstance(data, dict) or not isinstance(data.get("messages"), list):
         return jsonify({"error": "Send JSON with a 'messages' list."}), 400
 
-    # Keep only the text of the user's messages
     questions = [
         message["content"].strip()
         for message in data["messages"]
@@ -88,7 +81,6 @@ def chat():
         return jsonify({"error": "Your question is too long."}), 400
 
     question = questions[-1]
-    # Old questions are limited too, so one request cannot keep the server busy
     earlier = [q[:MAX_LENGTH] for q in questions[-MAX_HISTORY:-1]]
 
     try:
