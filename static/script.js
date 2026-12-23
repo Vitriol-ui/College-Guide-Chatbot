@@ -9,10 +9,9 @@ const form = document.getElementById("form");
 const input = document.getElementById("input");
 const sendBtn = document.getElementById("send");
 
-const chatHistory = []; // keeps the conversation so follow-up questions work
+const chatHistory = [];
 let busy = false;
 
-// Make text safe to show as HTML
 function escapeHtml(text) {
   return text
     .replace(/&/g, "&amp;")
@@ -20,7 +19,6 @@ function escapeHtml(text) {
     .replace(/>/g, "&gt;");
 }
 
-// Turn the bot's reply into simple HTML: paragraphs, bullet lists and **bold**
 function renderReply(text) {
   const lines = escapeHtml(text).split("\n");
   let html = "";
@@ -67,7 +65,6 @@ function renderReply(text) {
   return html.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
 }
 
-// Add a message bubble to the chat window
 function addMessage(role, text, extraClass) {
   const bubble = document.createElement("div");
   bubble.className = "msg " + (role === "user" ? "user" : "bot");
@@ -110,7 +107,6 @@ async function ask(question) {
     const response = await fetch(API_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      // only your recent questions, so long chats stay under the size limit
       body: JSON.stringify({ messages: chatHistory.filter(m => m.role === "user").slice(-8) }),
       signal: AbortSignal.timeout(10000) // give up after 10 seconds
     });
@@ -128,7 +124,7 @@ async function ask(question) {
   } catch (error) {
     typing.remove();
     chatHistory.pop();
-    input.value = question; // keep the question so it can be sent again
+    input.value = question; 
     addMessage(
       "assistant",
       serverError || "Couldn’t get an answer. Check your connection and try again.",
@@ -141,13 +137,11 @@ async function ask(question) {
   }
 }
 
-// Send button
 form.addEventListener("submit", function (event) {
   event.preventDefault();
   ask(input.value);
 });
 
-// Enter sends, Shift+Enter adds a new line
 input.addEventListener("keydown", function (event) {
   if (event.key === "Enter" && !event.shiftKey) {
     event.preventDefault();
@@ -155,13 +149,11 @@ input.addEventListener("keydown", function (event) {
   }
 });
 
-// Make the text box grow as the person types
 input.addEventListener("input", function () {
   input.style.height = "auto";
   input.style.height = Math.min(input.scrollHeight, 160) + "px";
 });
 
-// Starter question buttons
 document.querySelectorAll(".starters button").forEach(function (button) {
   button.addEventListener("click", function () {
     ask(button.textContent);
