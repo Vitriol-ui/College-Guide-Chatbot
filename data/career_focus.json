@@ -1,0 +1,321 @@
+{
+  "source": "vitriol_college_guide_chatbot_project",
+  "description": "Academic focus areas, career pathways, and emerging fields discussed for the chatbot.",
+  "categories": {
+    "academic_focus_areas": "Fields and subject areas students can explore during their studies.",
+    "career_pathways": "Potential professional roles and work areas related to a field.",
+    "emerging_fields": "Developing or fast-growing areas of work and technology."
+  },
+  "programs": {
+    "BCA": {
+      "academic_focus_areas": [
+        "AI and Machine Learning",
+        "Data Analytics and Business Intelligence",
+        "Web and Mobile App Development",
+        "Cybersecurity and Networking",
+        "Cloud Computing, IoT and UI/UX",
+        "Software Engineering and Application Development",
+        "Full-Stack Development",
+        "Database Administration",
+        "DevOps and Cloud Engineering",
+        "Game Development",
+        "Blockchain and Web3 Development",
+        "Quality Assurance and Software Testing",
+        "IT Support and System Administration",
+        "Business Process Automation",
+        "Digital Product Management"
+      ],
+      "career_pathways": [
+        "Software Developer",
+        "Web Developer",
+        "Mobile App Developer",
+        "Full-Stack Developer",
+        "Data Analyst",
+        "Database Administrator",
+        "Cybersecurity Analyst",
+        "Network Administrator",
+        "Cloud Support Associate",
+        "DevOps Associate",
+        "Software Tester",
+        "UI/UX Designer",
+        "IT Support Specialist",
+        "Game Developer"
+      ],
+      "emerging_fields": [
+        "Generative AI Applications",
+        "Blockchain and Web3",
+        "Internet of Things",
+        "Cloud-Native Application Development",
+        "Business Process Automation"
+      ]
+    },
+    "BSc CSIT": {
+      "academic_focus_areas": [
+        "Artificial Intelligence and Image Processing",
+        "Network and System Security",
+        "Databases, Data Warehousing and Data Mining",
+        "Embedded Systems, Robotics and IoT",
+        "Cloud Computing and GIS",
+        "Natural Language Processing",
+        "Computer Vision",
+        "Distributed Systems",
+        "High-Performance Computing",
+        "Network Engineering",
+        "Digital Forensics",
+        "Software Architecture",
+        "Mobile Computing",
+        "Human-Computer Interaction",
+        "Research and Advanced Computing"
+      ],
+      "career_pathways": [
+        "AI Engineer",
+        "Machine Learning Engineer",
+        "Computer Vision Engineer",
+        "Data Engineer",
+        "Database Engineer",
+        "Cybersecurity Engineer",
+        "Network Engineer",
+        "Systems Engineer",
+        "Embedded Systems Developer",
+        "Robotics Developer",
+        "Cloud Engineer",
+        "GIS Analyst",
+        "Software Architect",
+        "Research Assistant"
+      ],
+      "emerging_fields": [
+        "Generative AI",
+        "Autonomous Systems",
+        "Edge Computing",
+        "Quantum Computing Research",
+        "Advanced Computer Vision"
+      ]
+    },
+    "BBA": {
+      "academic_focus_areas": [
+        "Banking and Finance",
+        "Accounting and Taxation",
+        "Sales and Marketing Management",
+        "Operations, Supply Chain and Services Management",
+        "Management Information Systems and Entrepreneurship",
+        "Human Resource Management",
+        "International Business Management",
+        "Digital Marketing",
+        "Business Analytics",
+        "Strategic Management",
+        "Project Management",
+        "Retail and E-commerce Management",
+        "Corporate Governance",
+        "Public Relations and Corporate Communication",
+        "Business Consulting",
+        "Hospitality and Tourism Management",
+        "Startup and Innovation Management"
+      ],
+      "career_pathways": [
+        "Business Analyst",
+        "Marketing Executive",
+        "Sales Manager",
+        "Human Resource Officer",
+        "Accountant",
+        "Banking Officer",
+        "Operations Executive",
+        "Supply Chain Coordinator",
+        "Project Coordinator",
+        "Business Development Executive",
+        "Digital Marketing Specialist",
+        "Management Consultant",
+        "Entrepreneur"
+      ],
+      "emerging_fields": [
+        "Digital Business",
+        "E-commerce Management",
+        "Business Intelligence",
+        "Sustainable Business Management",
+        "Startup and Innovation Management"
+      ]
+    },
+    "BBM": {
+      "academic_focus_areas": [
+        "Banking Operations",
+        "Sales and Marketing",
+        "Insurance and Risk Management",
+        "Cooperatives and Microfinance",
+        "Entrepreneurship and Enterprise Development",
+        "Human Resource Management",
+        "Supply Chain and Logistics Management",
+        "Retail Management",
+        "Digital Business Management",
+        "International Trade Management",
+        "Project Management",
+        "Business Development",
+        "Small and Medium Enterprise Management",
+        "Financial Services Management",
+        "Social Entrepreneurship"
+      ],
+      "career_pathways": [
+        "Banking Operations Officer",
+        "Marketing Officer",
+        "Sales Executive",
+        "Insurance Officer",
+        "Microfinance Officer",
+        "Cooperative Manager",
+        "Business Development Officer",
+        "Entrepreneur",
+        "Retail Manager",
+        "Logistics Coordinator",
+        "Project Coordinator",
+        "Small Business Manager"
+      ],
+      "emerging_fields": [
+        "Digital Banking Operations",
+        "Financial Inclusion",
+        "Social Enterprise",
+        "Digital Commerce",
+        "Sustainable Supply Chains"
+      ]
+    },
+    "BBA-F": {
+      "academic_focus_areas": [
+        "Commercial and Investment Banking",
+        "Capital Markets and Portfolio Management",
+        "Insurance and Risk Management",
+        "Corporate Finance and Valuation",
+        "Microfinance and Treasury",
+        "Financial Technology",
+        "Financial Planning and Wealth Management",
+        "Investment Analysis",
+        "Credit and Loan Management",
+        "Financial Risk Management",
+        "International Finance",
+        "Financial Modelling and Data Analytics",
+        "Securities and Stock Market Analysis",
+        "Mergers and Acquisitions",
+        "Tax Planning and Financial Compliance",
+        "Digital Banking",
+        "Financial Consulting"
+      ],
+      "career_pathways": [
+        "Financial Analyst",
+        "Investment Analyst",
+        "Banking Officer",
+        "Credit Analyst",
+        "Risk Analyst",
+        "Treasury Associate",
+        "Portfolio Assistant",
+        "Insurance Officer",
+        "Financial Planner",
+        "Corporate Finance Associate",
+        "Microfinance Officer",
+        "Compliance Associate",
+        "FinTech Associate"
+      ],
+      "emerging_fields": [
+        "Financial Technology",
+        "Digital Banking",
+        "Algorithmic Finance",
+        "Financial Data Analytics",
+        "Digital Payments"
+      ]
+    },
+    "BSc Agriculture": {
+      "academic_focus_areas": [
+        "Agronomy",
+        "Horticulture",
+        "Genetics and Plant Breeding",
+        "Entomology and Plant Pathology",
+        "Soil Science",
+        "Agricultural Economics and Agribusiness",
+        "Agricultural Extension and Rural Development",
+        "Agricultural Biotechnology",
+        "Sustainable and Organic Agriculture",
+        "Precision Agriculture and Smart Farming",
+        "Irrigation and Water Resource Management",
+        "Seed Science and Technology",
+        "Postharvest Technology",
+        "Food Science and Technology",
+        "Plant Tissue Culture",
+        "Climate-Smart Agriculture",
+        "Agricultural Marketing and Trade",
+        "Farm Management",
+        "Agricultural Research and Development",
+        "Livestock and Poultry Management"
+      ],
+      "career_pathways": [
+        "Agriculture Officer",
+        "Agronomist",
+        "Horticulture Officer",
+        "Plant Breeding Assistant",
+        "Crop Protection Officer",
+        "Soil Science Technician",
+        "Agricultural Extension Officer",
+        "Agribusiness Officer",
+        "Farm Manager",
+        "Seed Production Officer",
+        "Agricultural Research Assistant",
+        "Food Quality Assistant",
+        "Irrigation and Water Management Assistant"
+      ],
+      "emerging_fields": [
+        "Precision Agriculture",
+        "Climate-Smart Agriculture",
+        "Agricultural Biotechnology",
+        "Smart Irrigation",
+        "Agricultural Drone Applications",
+        "Sustainable Food Systems"
+      ]
+    },
+    "BSc Forestry": {
+      "academic_focus_areas": [
+        "Silviculture and Forest Management",
+        "Community Forestry and Watershed Management",
+        "Wildlife and Biodiversity Conservation",
+        "Agroforestry",
+        "Forest Economics and Policy",
+        "GIS and Remote Sensing",
+        "Forest Ecology",
+        "Climate Change and Carbon Management",
+        "Forest Inventory and Resource Assessment",
+        "National Parks and Protected Area Management",
+        "Forest Products and Timber Technology",
+        "Soil Conservation and Watershed Restoration",
+        "Environmental Impact Assessment",
+        "Natural Resource Governance",
+        "Forest-Based Entrepreneurship",
+        "Ecotourism and Nature Conservation",
+        "Forest Research and Development",
+        "Disaster Risk Reduction and Forest Fire Management"
+      ],
+      "career_pathways": [
+        "Forestry Officer",
+        "Forest Ranger",
+        "Community Forestry Officer",
+        "Wildlife Conservation Officer",
+        "Biodiversity Research Assistant",
+        "Watershed Management Officer",
+        "GIS and Remote Sensing Analyst",
+        "Forest Inventory Technician",
+        "Environmental Officer",
+        "Protected Area Staff",
+        "Forest Products Officer",
+        "Forest Research Assistant",
+        "Ecotourism Coordinator"
+      ],
+      "emerging_fields": [
+        "Carbon Measurement and Forest Carbon Projects",
+        "Climate Change Adaptation",
+        "Remote Sensing and Geospatial Analysis",
+        "Nature-Based Solutions",
+        "Forest Fire Risk Management",
+        "Biodiversity Monitoring Technology"
+      ]
+    }
+  },
+  "chatbot_guidance": {
+    "display_as": [
+      "Academic focus areas",
+      "Career pathways",
+      "Emerging fields"
+    ],
+    "disclaimer": "These are guidance areas and possible career directions, not guarantees of employment or confirmation that every area is an official selectable specialization."
+  }
+}

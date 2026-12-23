@@ -1,0 +1,207 @@
+{
+  "principal": {"name": "Shusam Shrestha", "qualification": "", "email": "shusamshrestha@gmail.com", "phone": "9822222222"},
+  "college": {
+    "name": "Vitriol College of Higher Education",
+    "university": "Vitriol University",
+    "established": "2025 AD",
+    "address": "New Baneshwor, Kathmandu, Bagmati, Nepal",
+    "website": null,
+    "student_portal": {
+      "available": true,
+      "status": "under maintenance",
+      "message": "Sorry, the student portal is currently under maintenance. Students will be notified when it becomes accessible."
+    }
+  },
+  "programs": [
+    {"id": "bsc_csit", "name": "BSc CSIT", "duration": "4 years", "semesters": 8, "aliases": ["bsc csit", "bsc.csit", "bsccsit", "csit"]},
+    {"id": "bca", "name": "BCA", "duration": "4 years", "semesters": 8, "aliases": ["bca"]},
+    {"id": "bbm", "name": "BBM", "duration": "4 years", "semesters": 8, "aliases": ["bbm"]},
+    {"id": "bba", "name": "BBA", "duration": "4 years", "semesters": 8, "aliases": ["bba"]},
+    {"id": "bba_f", "name": "BBA-F", "duration": "4 years", "semesters": 8, "aliases": ["bba-f", "bba f", "bba finance"]},
+    {"id": "bsc_agriculture", "name": "BSc Agriculture", "duration": "4 years", "semesters": 8, "aliases": ["agriculture", "bsc agriculture", "bsc ag"]},
+    {"id": "bsc_forestry", "name": "BSc Forestry", "duration": "4 years", "semesters": 8, "aliases": ["forestry", "bsc forestry"]}
+  ],
+  "admissions": {
+    "general_requirements": [
+      "Meet the academic eligibility requirements for the selected program.",
+      "Apply for and pass the applicable entrance examination.",
+      "Be included in the published merit list.",
+      "Complete document verification and admission formalities before the deadline."
+    ],
+    "program_requirements": {
+      "bsc_csit": " 10+2 Science or an accepted equivalent, including the required Physics and Mathematics background, and qualification in the applicable entrance examination.",
+      "bca": "10+2, PCL or equivalent meeting the applicable minimum grade or division requirements, and qualification in the applicable entrance process.",
+      "bba": " 10+2, PCL or equivalent meeting the applicable minimum grade or division requirements, and qualification in the applicable entrance process.",
+      "bbm": " 10+2, PCL or equivalent meeting the applicable minimum grade or division requirements, and qualification in the applicable entrance process.",
+      "bba_f": " 10+2, PCL or equivalent meeting the applicable minimum grade or division requirements, and qualification in the applicable entrance process.",
+      "bsc_agriculture": "10+2 Science or an accepted relevant equivalent meeting the applicable subject and minimum grade requirements, and qualification in the applicable entrance examination.",
+      "bsc_forestry": "10+2 Science or an accepted relevant equivalent meeting the applicable subject and minimum grade requirements, and qualification in the applicable entrance examination."
+    },
+    "required_documents": [
+      "SEE marksheet",
+      "SEE character certificate",
+      "Grade 11 transcript",
+      "Grade 12 transcript",
+      "Grade 11 character certificate",
+      "Grade 12 character certificate",
+      "Citizenship certificate",
+      "Entrance examination admit card",
+      "Entrance examination scorecard",
+      "Passport-size photographs",
+      "Migration certificate",
+      "Provisional certificate"
+    ],
+    "eligibility_note": "Program eligibility criteria are reference descriptions based on the requested TU/AFU-style standards. Applicants should follow the current admission notice for the applicable program."
+  },
+  "fees": {
+    "currency": "NPR",
+    "note": "These are the fee figures supplied for this college chatbot project and may be subject to change.",
+    "programs": {
+      "bsc_csit": {"yearly": [300000, 260000, 220000, 170000], "semester": [150000, 130000, 110000, 85000], "total": 950000},
+      "bca": {"yearly": [185000, 170000, 155000, 140000], "semester": [92500, 85000, 77500, 70000], "total": 650000},
+      "bba": {"yearly": [150000, 137500, 125000, 112500], "semester": [75000, 68750, 62500, 56250], "total": 525000},
+      "bbm": {"yearly": [150000, 137500, 125000, 112500], "semester": [75000, 68750, 62500, 56250], "total": 525000},
+      "bba_f": {"yearly": [170000, 155000, 140000, 120000], "semester": [85000, 77500, 70000, 60000], "total": 585000},
+      "bsc_agriculture": {"yearly": [260000, 230000, 200000, 175000], "semester": [130000, 115000, 100000, 87500], "total": 865000},
+      "bsc_forestry": {"yearly": [260000, 230000, 200000, 175000], "semester": [130000, 115000, 100000, 87500], "total": 865000}
+    }
+  },
+  "scholarships": [
+    {"type": "Entrance topper", "benefit": "100% tuition fee waiver"},
+    {"type": "Semester topper", "benefit": "80% tuition fee waiver"},
+    {"type": "Merit-based", "benefit": "25%–50% tuition fee waiver, depending on academic performance"},
+    {"type": "Need-based", "benefit": "Assistance based on the student's financial condition"}
+  ],
+  "facilities": [
+    "Computer laboratories", "Library", "Digital classrooms", "Science laboratories",
+    "Agriculture and Forestry practical laboratories", "Canteen", "Sports facilities",
+    "Wi-Fi and internet", "Sports ground", "Student clubs and communities"
+  ],
+  "unavailable_facilities": ["Hostel", "College transportation"],
+  "clubs": [
+    "IT and Coding Club", "Robotics Club", "Sports Club", "Music and Cultural Club",
+    "Social Service Club", "Entrepreneurship Club", "Agriculture and Forestry Club"
+  ],
+  "departments": [
+    {"name": "Department of Computer Science and IT", "hod": "Shusam Shrestha"},
+    {"name": "Department of Computer Applications", "hod": "Shrijit Luitel"},
+    {"name": "Department of Management", "hod": "Ishank Karki"},
+    {"name": "Department of Agriculture", "hod": "Swikar Phuyal"},
+    {"name": "Department of Forestry", "hod": "Karus Niroula"}
+  ],
+  "examinations": {
+    "assessment_methods": [
+      "Internal assessments",
+      "Mid-term examinations",
+      "Final semester examinations",
+      "Practical examinations and laboratory assessments"
+    ],
+    "minimum_attendance_percentage": 70,
+    "attendance_note": "The college project policy supplied for this chatbot is a minimum of 70% attendance to be eligible to sit examinations.",
+    "results": "Results and grades are published through official college announcements or the student portal when accessible."
+  },
+  "class_timings": {
+    "bsc_csit": "7:00 AM – 10:20 AM",
+    "bca": "7:00 AM – 10:20 AM",
+    "bba": "6:30 AM – 9:20 AM",
+    "bbm": "6:30 AM – 9:20 AM",
+    "bba_f": "6:30 AM – 9:20 AM",
+    "bsc_agriculture": "7:00 AM – 10:50 AM",
+    "bsc_forestry": "7:00 AM – 10:50 AM"
+  },
+  "office_hours": {
+    "monday_to_friday": "6:30 AM – 2:00 PM",
+    "saturday": "Closed",
+    "sunday": "Closed"
+  },
+  "holidays": [
+    "Saturday", "Sunday", "Government public holidays", "Dashain vacation",
+    "Tihar vacation", "Winter vacation", "Summer vacation", "Special college holidays"
+  ],
+  "academic_calendar": {
+    "items_announced_by_college": [
+      "New student orientation",
+      "Semester start and end dates",
+      "Internal assessment schedules",
+      "Mid-term examination schedules",
+      "Final examination schedules",
+      "Practical examination schedules",
+      "Semester result publication",
+      "Public holidays and college vacations",
+      "Project submission deadlines",
+      "Registration and admission deadlines"
+    ],
+    "notice": "Specific dates have not been provided. Please check official college announcements for the latest academic calendar."
+  },
+  "student_services": [
+    "Student ID card services", "Recommendation letters", "Bonafide certificates",
+    "Transcript and character certificates", "Leave applications", "Complaint and feedback system",
+    "Lost and found", "Student counselling", "Fee payment assistance",
+    "Student clubs and event registration", "Scholarship application assistance",
+    "Course registration support", "Examination form assistance", "IT and technical support",
+    "Student event and competition information", "Grievance and dispute assistance",
+    "Academic advising", "Project and research guidance", "Alumni support"
+  ],
+  "career_services": [
+    "Internship guidance and opportunities", "CV and resume preparation", "Career counselling",
+    "Job placement assistance", "Industry visits and workshops",
+    "Interview preparation and mock interviews", "Networking with companies and alumni",
+    "Career development seminars", "Technical and soft-skills training",
+    "Professional communication training", "Entrepreneurship and startup guidance",
+    "Project development and portfolio building", "Job vacancy and internship notifications",
+    "Guest lectures from industry professionals", "Career fairs and recruitment events",
+    "Freelancing guidance", "Higher education and scholarship guidance"
+  ],
+  "events": {
+    "activities": [
+      "Weekly workshops", "Welcome and orientation programs", "Annual college fest",
+      "Sports competitions", "Hackathons and coding competitions", "Project exhibitions",
+      "Cultural programs", "Debate and quiz competitions", "Educational tours and field visits",
+      "Graduation and farewell programs", "Blood donation and social service events",
+      "Entrepreneurship and startup events", "Guest lectures",
+      "Science and technology exhibitions", "Inter-college competitions", "Career fairs",
+      "Club activities and student gatherings", "Agriculture and Forestry field activities"
+    ],
+    "weekly_workshop_topics": [
+      "Programming and technology",
+      "Artificial intelligence and machine learning",
+      "Entrepreneurship",
+      "Communication and soft skills",
+      "Agriculture and Forestry",
+      "Career development"
+    ]
+  },
+  "notices": [
+    "Admission notices", "Examination notices", "Class cancellations", "Holiday announcements",
+    "Workshop and event announcements", "Scholarship notices", "Important deadlines"
+  ],
+  "notice_guidance": "For current dates, notices and announcements, check the official college announcement channels. The chatbot should not invent current notices.",
+  "fallback": "Sorry, I don't have an answer for that yet. You can ask me about admissions, syllabus, fees, facilities.",
+  "topics": [
+    {"id": "greeting", "keywords": ["hi", "hello", "hey", "namaste", "good morning", "oi", "oee", "good afternoon"], "answer": "Hello! Welcome to Vitriol College of Higher Education. What would you like to know about the college?"},
+    {"id": "greetings", "keywords": ["Bye", "bhag", "la", "lala", "Thanks", "Thank you", "see you", "see you later", "take care", "good night", "oee"], "answer": "Thank you for visiting Vitriol College of Higher Education! Have a wonderful day. Feel free to ask me anything whenever you need help."},
+    {"id": "introduction", "keywords": ["introduction", "overview", "history", "about the college", "about this college"], "answer": "Vitriol College of Higher Education is located in New Baneshwor, Kathmandu, Bagmati, Nepal. It was established in 2025 AD."},
+    {"id": "scholarships", "keywords": ["scholarship", "scholarships", "financial aid", "discount", "fee waiver"], "answer": "Scholarships include a 100% tuition fee waiver for the entrance topper, 80% for the semester topper, 25%–50% merit-based waivers, and need-based assistance according to financial condition."},
+    {"id": "principal", "keywords": ["principal","princpal", "principle"], "answer": "The name of principal is MR. Shusam Shrestha. "},
+    {"id": "admission", "keywords": ["admission", "admissions", "apply", "enroll", "enrol", "eligibility", "entrance", "merit list", "documents"], "answer": "Admission generally requires meeting the selected program's academic eligibility, passing the applicable entrance examination, appearing on the published merit list, and completing document verification and admission formalities."},
+    {"id": "courses", "keywords": ["course", "courses", "program", "programs", "programme", "faculties offered"], "answer": "The college offers BSc CSIT, BCA, BBM, BBA, BBA-F, BSc Agriculture and BSc Forestry. Ask about a specific program for more information."},
+    {"id": "syllabus", "keywords": ["syllabus", "subject", "subjects", "curriculum"], "answer": "The detailed syllabus has not been added yet. Please contact your department for the current syllabus."},
+    {"id": "fees", "keywords": ["fee", "fees", "cost", "tuition", "payment", "installment"], "answer": "The college fee information is available program-wise, including yearly, semester and total fees. Please mention your program to see its fee structure."},
+    {"id": "facilities", "keywords": ["facility", "facilities", "library", "lab", "labs", "hostel", "canteen", "wifi", "sports", "transport", "bus"], "answer": "Facilities include computer and science laboratories, a library, digital classrooms, canteen, Wi-Fi, sports facilities and a sports ground. Hostel and college transportation are not available."},
+    {"id": "faculty", "keywords": ["faculty", "teacher", "teachers", "lecturer", "professor", "department", "departments", "hod"], "answer": "The college has departments for Computer Science and IT, Computer Applications, Management, Agriculture and Forestry."},
+    {"id": "exams", "keywords": ["exam", "exams", "examination", "result", "results", "attendance", "grading"], "answer": "Assessment includes internal assessments, mid-term examinations, final semester examinations and practical or laboratory assessments. The college project policy requires at least 70% attendance to sit examinations."},
+    {"id": "timings", "keywords": ["class", "classes", "timing", "timings", "time", "schedule", "routine"], "answer": "Class timings vary by program. Please mention your program so I can provide its schedule."},
+    {"id": "contact", "keywords": ["contact", "phone", "email", "website", "office"], "answer": "Phone: 9811111111\nEmail: vitriolcollege@gmail.edu.np\nWebsite: Not available.\nOffice hours: Monday to Friday, 6:30 AM – 2:00 PM."},
+    {"id": "portal", "keywords": ["portal", "student portal", "login", "online portal"], "answer": "The student portal is available but is currently under maintenance. Sorry for the inconvenience. Students will be notified when it becomes accessible."},
+    {"id": "career_focus", "keywords": ["career", "careers", "career focus", "focus area", "specialization"], "answer": "Common career focus areas:\n- BSc CSIT and BCA: software and web development, data and AI, networking and cybersecurity\n- BBA, BBM and BBA-F: finance and banking, marketing, human resources, entrepreneurship\n- BSc Agriculture: crop and livestock production, agribusiness, research\n- BSc Forestry: forest management, conservation, environmental work"},
+    {"id": "internship", "keywords": ["internship", "internships", "intern", "job", "jobs", "placement"], "answer": "Career support includes internship guidance, CV preparation, career counselling, job placement assistance, interview preparation, industry visits, workshops, career fairs, freelancing guidance and higher education guidance."},
+    {"id": "academic_calendar", "keywords": ["academic calendar", "calendar", "semester dates", "exam routine", "holidays", "vacation"], "answer": "The academic calendar includes semester dates, assessment schedules, examinations, results, project deadlines and holidays. Please check official college announcements for exact dates."},
+    {"id": "student_services", "keywords": ["student services", "id card", "recommendation letter", "bonafide", "transcript", "leave application", "complaint", "lost and found"], "answer": "Student services include ID cards, recommendation and bonafide letters, transcripts, leave applications, feedback and complaints, counselling, fee assistance, course registration and technical support."},
+    {"id": "events", "keywords": ["events", "activities", "workshop", "workshops", "college fest", "hackathon", "competition"], "answer": "College activities include weekly workshops, orientation, annual fest, sports, hackathons, project exhibitions, cultural programs, field visits, guest lectures and career events."},
+    {"id": "notices", "keywords": ["notice", "notices", "announcement", "announcements", "class cancellation", "deadline"], "answer": "Notices cover admissions, examinations, class cancellations, holidays, workshops, events, scholarships and deadlines. Check official college announcements for the latest updates."},
+    {"id": "location", "keywords": ["location", "address", "located", "where is the college", "where is college", "where is vitriol"], "answer": "Vitriol College of Higher Education is located in New Baneshwor, Kathmandu, Bagmati, Nepal."},
+    {"id": "office_hours", "keywords": ["office hours", "office hour", "office time", "office timing", "office timings", "office open", "office close"], "answer": "Office hours: Monday to Friday, 6:30 AM – 2:00 PM. Closed Saturday and Sunday."},
+    {"id": "clubs", "keywords": ["club", "clubs"], "answer": "College clubs:\n- IT and Coding Club\n- Robotics Club\n- Sports Club\n- Music and Cultural Club\n- Social Service Club\n- Entrepreneurship Club\n- Agriculture and Forestry Club"}
+    
+  ]
+}

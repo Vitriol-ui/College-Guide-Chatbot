@@ -1,0 +1,44 @@
+{
+  "source": "vitriol_college_guide_chatbot_project",
+  "currency": "NPR",
+  "scholarships": [
+    {
+      "name": "Entrance Topper Scholarship",
+      "type": "merit_based",
+      "benefit": "100% tuition fee waiver",
+      "eligibility": "Awarded to the student who achieves the top position in the entrance examination.",
+      "coverage": "Tuition fee only"
+    },
+    {
+      "name": "Semester Topper Scholarship",
+      "type": "academic_performance",
+      "benefit": "80% tuition fee waiver",
+      "eligibility": "Awarded to the student who achieves the top academic position in a semester.",
+      "coverage": "Tuition fee only"
+    },
+    {
+      "name": "Merit-Based Scholarship",
+      "type": "merit_based",
+      "benefit": "25% to 50% tuition fee waiver",
+      "eligibility": "Based on academic performance and merit, according to college scholarship criteria.",
+      "coverage": "Tuition fee only"
+    },
+    {
+      "name": "Need-Based Financial Assistance",
+      "type": "need_based",
+      "benefit": "Financial assistance according to the student's financial condition.",
+      "eligibility": "Based on the student's demonstrated financial need and college assessment.",
+      "coverage": "Amount and coverage determined by the college."
+    }
+  ],
+  "application_guidance": [
+    "Students should contact the college administration for application dates and procedures.",
+    "Applicants may be asked to provide academic records or supporting financial documents.",
+    "Scholarship awards are subject to eligibility, available funds, and college approval."
+  ],
+  "important_notes": [
+    "The scholarship benefits listed here are project-provided information.",
+    "A tuition fee waiver does not necessarily cover admission fees, examination fees, or other charges.",
+    "Students should confirm current scholarship conditions with the college before applying."
+  ]
+}

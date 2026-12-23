@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>College Guide Chatbox</title>
+  
+ <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="{{ url_for('static', filename='script.js') }}" defer></script>
+  
+</head>
+<body>
+
+<header>
+  <div class="wrap header-content">
+
+<img src="{{ url_for('static', filename='image.png') }}"
+     alt="College Logo" class="college-img">
+
+    <div class="header-text">
+      <h1>College Guide Chatbox</h1>
+      <p>Ask about courses, admissions, scholarships, studying and careers.</p>
+    </div>
+
+  </div>
+</header>
+
+  <main id="scroller">
+    <div class="wrap">
+      <div id="log" role="log" aria-live="polite" aria-label="Conversation">
+        <div class="empty" id="empty">
+          <h2>What would you like to know?</h2>
+          <div class="starters">
+            <button type="button">What programs are available at this college?</button>
+            <button type="button">What should I include in a scholarship application?</button>
+           <button type="button">What are the class timings of each program?</button>
+            <button type="button">How do I find my first internship?</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <form id="form">
+    <div class="wrap">
+      <div class="row">
+        <textarea id="input" rows="1" placeholder="Ask a college question" aria-label="Your question"></textarea>
+        <button id="send" type="submit">Send</button>
+      </div>
+      <p class="note">General guidance only. Confirm dates and fees on the official college website.</p>
+    </div>
+  </form>
+
+</body>
+</html>

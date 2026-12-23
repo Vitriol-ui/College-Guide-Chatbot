@@ -1,0 +1,222 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  color: #222222;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/*image*/
+.college-img {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  left: -165px;
+  top: 50%;
+  transform: translateY(-50%);
+  object-fit: contain;
+}
+
+/* Header */
+header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.header-content {
+  position: relative;
+}
+
+.header-text h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.header-text p {
+  margin: 4px 0 0;
+  color: #666666;
+  font-size: 14px;
+}
+
+
+
+/* Chat area */
+main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+#log {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.msg {
+  max-width: 100%;
+}
+
+.msg.user {
+  align-self: flex-end;
+  max-width: 85%;
+  padding: 10px 14px;
+  background: #2563eb;
+  color: #ffffff;
+  border-radius: 12px;
+  white-space: pre-wrap;
+}
+
+.msg.bot {
+  align-self: flex-start;
+  max-width: 85%;
+  padding: 10px 14px;
+  background: #f1f1f1;
+  border-radius: 12px;
+}
+
+.msg.bot p {
+  margin: 0 0 8px;
+}
+
+.msg.bot p:last-child,
+.msg.bot ul:last-child {
+  margin-bottom: 0;
+}
+
+.msg.bot ul {
+  margin: 0 0 8px;
+  padding-left: 20px;
+}
+
+.msg.error {
+  background: #fdecec;
+  color: #b42318;
+}
+
+.typing {
+  color: #666666;
+  font-size: 14px;
+}
+
+/* Starter questions */
+.empty h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.starters {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.starters button {
+  padding: 8px 12px;
+  font: inherit;
+  text-align: left;
+  color: #222222;
+  background: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.starters button:hover {
+  background: #f5f5f5;
+}
+
+/* Input area */
+form {
+  padding: 12px 20px 18px;
+  border-top: 1px solid #e5e5e5;
+  background: #ffffff;
+}
+
+.row {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+textarea {
+  flex: 1;
+  min-height: 65px;
+  max-height: 200px;
+  padding: 18px 20px;
+  font: inherit;
+  font-size: 17px;
+  color: #222222;
+  background: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 12px;
+  resize: none;
+}
+textarea:focus {
+  outline: 2px solid #2563eb;
+  border-color: transparent;
+}
+
+#send {
+  padding: 10px 18px;
+  font: inherit;
+  color: #ffffff;
+  background: #2563eb;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#send:hover {
+  background: #1d4ed8;
+}
+
+#send:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.note {
+  margin: 8px 0 0;
+  color: #777777;
+  font-size: 12px;
+}
+
+/* Small screens */
+@media (max-width: 520px) {
+  header,
+  main,
+  form {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .msg.user,
+  .msg.bot {
+    max-width: 95%;
+  }
+}
+/* Narrow screens: keep the whole logo visible beside the title */
+@media (max-width: 1040px) {
+  .header-content { display: flex; align-items: center; gap: 12px; }
+  .college-img { position: static; transform: none; width: 90px; height: 90px; object-fit: cover; flex-shrink: 0; }
+}

@@ -1,0 +1,189 @@
+{
+  "source": "vitriol_college_guide_chatbot_project",
+  "currency": "NPR",
+  "fee_note": "These are project-provided fee figures and may be subject to change. Confirm the latest fee notice with the college before payment.",
+  "program_fees": {
+    "BSc CSIT": {
+      "year_wise": [
+        {
+          "year": 1,
+          "annual_fee": 300000,
+          "semester_fee": 150000
+        },
+        {
+          "year": 2,
+          "annual_fee": 260000,
+          "semester_fee": 130000
+        },
+        {
+          "year": 3,
+          "annual_fee": 220000,
+          "semester_fee": 110000
+        },
+        {
+          "year": 4,
+          "annual_fee": 170000,
+          "semester_fee": 85000
+        }
+      ],
+      "total_program_fee": 950000
+    },
+    "BCA": {
+      "year_wise": [
+        {
+          "year": 1,
+          "annual_fee": 185000,
+          "semester_fee": 92500
+        },
+        {
+          "year": 2,
+          "annual_fee": 170000,
+          "semester_fee": 85000
+        },
+        {
+          "year": 3,
+          "annual_fee": 155000,
+          "semester_fee": 77500
+        },
+        {
+          "year": 4,
+          "annual_fee": 140000,
+          "semester_fee": 70000
+        }
+      ],
+      "total_program_fee": 650000
+    },
+    "BBA": {
+      "year_wise": [
+        {
+          "year": 1,
+          "annual_fee": 150000,
+          "semester_fee": 75000
+        },
+        {
+          "year": 2,
+          "annual_fee": 137500,
+          "semester_fee": 68750
+        },
+        {
+          "year": 3,
+          "annual_fee": 125000,
+          "semester_fee": 62500
+        },
+        {
+          "year": 4,
+          "annual_fee": 112500,
+          "semester_fee": 56250
+        }
+      ],
+      "total_program_fee": 525000
+    },
+    "BBM": {
+      "year_wise": [
+        {
+          "year": 1,
+          "annual_fee": 150000,
+          "semester_fee": 75000
+        },
+        {
+          "year": 2,
+          "annual_fee": 137500,
+          "semester_fee": 68750
+        },
+        {
+          "year": 3,
+          "annual_fee": 125000,
+          "semester_fee": 62500
+        },
+        {
+          "year": 4,
+          "annual_fee": 112500,
+          "semester_fee": 56250
+        }
+      ],
+      "total_program_fee": 525000,
+      "fee_basis": "Same fee structure as BBA, as provided for the project."
+    },
+    "BBA-F": {
+      "year_wise": [
+        {
+          "year": 1,
+          "annual_fee": 170000,
+          "semester_fee": 85000
+        },
+        {
+          "year": 2,
+          "annual_fee": 155000,
+          "semester_fee": 77500
+        },
+        {
+          "year": 3,
+          "annual_fee": 140000,
+          "semester_fee": 70000
+        },
+        {
+          "year": 4,
+          "annual_fee": 120000,
+          "semester_fee": 60000
+        }
+      ],
+      "total_program_fee": 585000
+    },
+    "BSc Agriculture": {
+      "year_wise": [
+        {
+          "year": 1,
+          "annual_fee": 260000,
+          "semester_fee": 130000
+        },
+        {
+          "year": 2,
+          "annual_fee": 230000,
+          "semester_fee": 115000
+        },
+        {
+          "year": 3,
+          "annual_fee": 200000,
+          "semester_fee": 100000
+        },
+        {
+          "year": 4,
+          "annual_fee": 175000,
+          "semester_fee": 87500
+        }
+      ],
+      "total_program_fee": 865000
+    },
+    "BSc Forestry": {
+      "year_wise": [
+        {
+          "year": 1,
+          "annual_fee": 260000,
+          "semester_fee": 130000
+        },
+        {
+          "year": 2,
+          "annual_fee": 230000,
+          "semester_fee": 115000
+        },
+        {
+          "year": 3,
+          "annual_fee": 200000,
+          "semester_fee": 100000
+        },
+        {
+          "year": 4,
+          "annual_fee": 175000,
+          "semester_fee": 87500
+        }
+      ],
+      "total_program_fee": 865000,
+      "fee_basis": "Same fee structure as Agriculture, as provided for the project."
+    }
+  },
+  "payment_guidance": [
+    "Semester fees are shown as half of the annual fee.",
+    "Students should confirm payment deadlines and accepted payment methods with the college office.",
+    "Additional charges, if any, should be confirmed from the latest official fee notice."
+  ]
+}

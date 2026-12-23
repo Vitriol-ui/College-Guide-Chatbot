@@ -1,0 +1,1795 @@
+{
+  "source": "Vitriol College Guide Chatbot project",
+  "description": "Semester-wise subject reference data collected for the chatbot. Entries are included only where subject details were available in the conversation.",
+  "credit_hours_note": "For most programs, credit_hours is a numeric value. Agriculture entries retain theory_plus_practical notation where that was the available format.",
+  "programs": {
+    "BSc CSIT": {
+      "curriculum_reference": "TU 2079 curriculum",
+      "total_credits_reference": 126,
+      "specialization_type": "electives",
+      "semesters": {
+        "1": [
+          {
+            "subject_code": "CSC114",
+            "subject_name": "Introduction to Information Technology",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC115",
+            "subject_name": "C Programming",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC116",
+            "subject_name": "Digital Logic",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MTH117",
+            "subject_name": "Mathematics I",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "PHY118",
+            "subject_name": "Physics",
+            "credit_hours": 3
+          }
+        ],
+        "2": [
+          {
+            "subject_code": "CSC165",
+            "subject_name": "Discrete Structure",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC166",
+            "subject_name": "Object Oriented Programming",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC167",
+            "subject_name": "Microprocessor",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MTH168",
+            "subject_name": "Mathematics II",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "STA169",
+            "subject_name": "Statistics I",
+            "credit_hours": 3
+          }
+        ],
+        "3": [
+          {
+            "subject_code": "CSC211",
+            "subject_name": "Data Structure and Algorithms",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC212",
+            "subject_name": "Numerical Method",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC213",
+            "subject_name": "Computer Architecture",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC214",
+            "subject_name": "Computer Graphics",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "STA215",
+            "subject_name": "Statistics II",
+            "credit_hours": 3
+          }
+        ],
+        "4": [
+          {
+            "subject_code": "CSC262",
+            "subject_name": "Theory of Computation",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC263",
+            "subject_name": "Computer Networks",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC264",
+            "subject_name": "Operating Systems",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC265",
+            "subject_name": "Database Management System",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC266",
+            "subject_name": "Artificial Intelligence",
+            "credit_hours": 3
+          }
+        ],
+        "5": [
+          {
+            "subject_code": "CSC325",
+            "subject_name": "Design and Analysis of Algorithms",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC326",
+            "subject_name": "System Analysis and Design",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC327",
+            "subject_name": "Cryptography",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC328",
+            "subject_name": "Simulation and Modeling",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC329",
+            "subject_name": "Web Technology",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "Elective I",
+            "subject_name": "Elective I",
+            "credit_hours": 3
+          }
+        ],
+        "6": [
+          {
+            "subject_code": "CSC375",
+            "subject_name": "Software Engineering",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC376",
+            "subject_name": "Compiler Design and Construction",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC377",
+            "subject_name": "E-Governance",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC378",
+            "subject_name": "NET Centric Computing",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC379",
+            "subject_name": "Technical Writing",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "Elective II",
+            "subject_name": "Elective II",
+            "credit_hours": 3
+          }
+        ],
+        "7": [
+          {
+            "subject_code": "CSC419",
+            "subject_name": "Advanced Java Programming",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC420",
+            "subject_name": "Data Warehousing and Data Mining",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT421",
+            "subject_name": "Principles of Management",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC422",
+            "subject_name": "Project Work",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "Elective III",
+            "subject_name": "Elective III",
+            "credit_hours": 3
+          }
+        ],
+        "8": [
+          {
+            "subject_code": "CSC475",
+            "subject_name": "Advanced Database",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "CSC476",
+            "subject_name": "Internship",
+            "credit_hours": 6
+          },
+          {
+            "subject_code": "Elective IV",
+            "subject_name": "Elective IV",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "Elective V",
+            "subject_name": "Elective V",
+            "credit_hours": 3
+          }
+        ]
+      },
+      "electives": {
+        "elective_i": [
+          "Multimedia Computing",
+          "Wireless Networking",
+          "Image Processing",
+          "Knowledge Management",
+          "Society and Ethics in IT",
+          "Microprocessor Based Design"
+        ],
+        "elective_ii": [
+          "Applied Logic",
+          "E-Commerce",
+          "Automation and Robotics",
+          "Neural Networks",
+          "Computer Hardware Design",
+          "Cognitive Science"
+        ],
+        "elective_iii": [
+          "Information Retrieval",
+          "Database Administration",
+          "Software Project Management",
+          "Network Security",
+          "Digital System Design",
+          "International Marketing"
+        ],
+        "elective_iv_and_v": [
+          "Advanced Networking with IPv6",
+          "Distributed Networking",
+          "Game Technology",
+          "Distributed and Object-Oriented Database",
+          "Introduction to Cloud Computing",
+          "Geographical Information System",
+          "Decision Support System and Expert System",
+          "Mobile Application Development",
+          "Real Time Systems",
+          "Network and System Administration",
+          "Embedded Systems Programming",
+          "International Business Management"
+        ]
+      }
+    },
+    "BCA": {
+      "curriculum_reference": "TU 2025 curriculum",
+      "official_total_credits_reference": 130,
+      "listed_course_credit_sum_reference": 131,
+      "specialization_type": "electives",
+      "semesters": {
+        "1": [
+          {
+            "subject_code": "BCA 101",
+            "subject_name": "Computer Fundamentals and Applications",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 102",
+            "subject_name": "Programming in C",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 103",
+            "subject_name": "Digital Logic",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 104",
+            "subject_name": "Mathematics-I",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 105",
+            "subject_name": "Professional Communication and Ethics",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 106",
+            "subject_name": "Hardware Workshop",
+            "credit_hours": 1
+          }
+        ],
+        "2": [
+          {
+            "subject_code": "BCA 151",
+            "subject_name": "Discrete Structure",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 152",
+            "subject_name": "Microprocessor and Computer Architecture",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 153",
+            "subject_name": "OOP in Java",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 154",
+            "subject_name": "Mathematics-II",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 155",
+            "subject_name": "UX/UI Design",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 156",
+            "subject_name": "Principles of Management",
+            "credit_hours": 1
+          }
+        ],
+        "3": [
+          {
+            "subject_code": "BCA 201",
+            "subject_name": "Data Structure and Algorithms",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 202",
+            "subject_name": "Database Management System",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 203",
+            "subject_name": "Web Technology-I",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 204",
+            "subject_name": "System Analysis and Design",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 205",
+            "subject_name": "Probability and Statistics",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 206",
+            "subject_name": "Applied Economics",
+            "credit_hours": 2
+          }
+        ],
+        "4": [
+          {
+            "subject_code": "BCA 251",
+            "subject_name": "Operating Systems",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 252",
+            "subject_name": "Software Engineering",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 253",
+            "subject_name": "Numerical Methods",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 254",
+            "subject_name": "Python Programming",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 255",
+            "subject_name": "Web Technology-II",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 256",
+            "subject_name": "Project-I",
+            "credit_hours": 2
+          }
+        ],
+        "5": [
+          {
+            "subject_code": "BCA 301",
+            "subject_name": "Computer Network",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 302",
+            "subject_name": "Artificial Intelligence",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 303",
+            "subject_name": "Advance Java Programming",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 304",
+            "subject_name": "MIS and e-Business",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 305",
+            "subject_name": "Society and Technology",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 306",
+            "subject_name": "Project-II",
+            "credit_hours": 3
+          }
+        ],
+        "6": [
+          {
+            "subject_code": "BCA 351",
+            "subject_name": "Computer Graphics and Animation",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 352",
+            "subject_name": "Mobile Programming",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 353",
+            "subject_name": "Cryptography and Network Security",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 354",
+            "subject_name": "Technical Writing",
+            "credit_hours": 2
+          },
+          {
+            "subject_code": "BCA 355",
+            "subject_name": "Distributed System",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 356",
+            "subject_name": "Project-III",
+            "credit_hours": 3
+          }
+        ],
+        "7": [
+          {
+            "subject_code": "BCA 401",
+            "subject_name": "Cyber Security and Ethical Hacking",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 402",
+            "subject_name": "Software Project Management",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 403",
+            "subject_name": "Financial Accounting",
+            "credit_hours": 2
+          },
+          {
+            "subject_code": "BCA 404",
+            "subject_name": "Project-IV",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 405",
+            "subject_name": "Elective-I",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 406",
+            "subject_name": "Elective-II",
+            "credit_hours": 3
+          }
+        ],
+        "8": [
+          {
+            "subject_code": "BCA 451",
+            "subject_name": "Cloud Computing",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 452",
+            "subject_name": "Internship",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 453",
+            "subject_name": "Elective-III",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "BCA 454",
+            "subject_name": "Elective-IV",
+            "credit_hours": 3
+          }
+        ]
+      },
+      "electives": {
+        "elective_i": [
+          "Machine Learning",
+          "E-Commerce",
+          "Database Administration",
+          "Linux"
+        ],
+        "elective_ii": [
+          ".NET Technology",
+          "Business Intelligence",
+          "Software Testing and Quality Assurance",
+          "Data Visualization"
+        ],
+        "elective_iii": [
+          "Network Administration",
+          "E-Governance",
+          "Database Programming",
+          "Geographical Information System"
+        ],
+        "elective_iv": [
+          "Digital Marketing and SEO",
+          "Image Processing",
+          "Internet of Things",
+          "Data Mining and Data Warehouse"
+        ]
+      }
+    },
+    "BBA": {
+      "curriculum_reference": "TU 2021 curriculum",
+      "total_credits_reference": 120,
+      "specialization_type": "formal_specialization_areas",
+      "semesters": {
+        "1": [
+          {
+            "subject_code": "ENG 201",
+            "subject_name": "English I",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT 231",
+            "subject_name": "Foundation of Business Management",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "ECO 203",
+            "subject_name": "Micro Economics for Business",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MTH 201",
+            "subject_name": "Business Mathematics I",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "IT 231",
+            "subject_name": "IT and Applications",
+            "credit_hours": 3
+          }
+        ],
+        "2": [
+          {
+            "subject_code": "ENG 202",
+            "subject_name": "English II",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "ACC 201",
+            "subject_name": "Financial Accounting",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "ECO 204",
+            "subject_name": "Macro Economics for Business",
+            "credit_hours": 2
+          },
+          {
+            "subject_code": "ECO 205",
+            "subject_name": "Seminar on Contemporary Issues of Macro Economics",
+            "credit_hours": 1
+          },
+          {
+            "subject_code": "MTH 202",
+            "subject_name": "Business Mathematics II",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "IT 232",
+            "subject_name": "Database Management System",
+            "credit_hours": 3
+          }
+        ],
+        "3": [
+          {
+            "subject_code": "ENG 203",
+            "subject_name": "Business Communication",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "STT 201",
+            "subject_name": "Business Statistics",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT 232",
+            "subject_name": "Leadership and Organizational Behavior",
+            "credit_hours": 2
+          },
+          {
+            "subject_code": "MGT 233",
+            "subject_name": "Seminar in Leadership and Organizational Behavior",
+            "credit_hours": 1
+          },
+          {
+            "subject_code": "FIN 206",
+            "subject_name": "Fundamentals of Finance",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "ACC 202",
+            "subject_name": "Cost and Management Accounting",
+            "credit_hours": 3
+          }
+        ],
+        "4": [
+          {
+            "subject_code": "MGT 234",
+            "subject_name": "Legal Environment for Business in Nepal",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT 235",
+            "subject_name": "Human Resource Management and Technology",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "IT 233",
+            "subject_name": "Business Information System",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MKT 201",
+            "subject_name": "Fundamentals of Marketing",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "FIN 207",
+            "subject_name": "Financial Management",
+            "credit_hours": 3
+          }
+        ],
+        "5": [
+          {
+            "subject_code": "MGT 236",
+            "subject_name": "Business Environment",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "ACC 204",
+            "subject_name": "Taxation and Auditing",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT 205",
+            "subject_name": "Operations Management",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "SOC 203",
+            "subject_name": "Sociology for Business Management",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "PSY 202",
+            "subject_name": "Psychology",
+            "credit_hours": 3
+          }
+        ],
+        "6": [
+          {
+            "subject_code": "RCH 201",
+            "subject_name": "Business Research Methods",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "FIN 208",
+            "subject_name": "Financial Markets & Services",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "SOC 204",
+            "subject_name": "Nepalese History and Politics",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT 237",
+            "subject_name": "Entrepreneurship & Business Resource Mapping",
+            "credit_hours": 2
+          },
+          {
+            "subject_code": "MGT 238",
+            "subject_name": "Practicum on Business Plan",
+            "credit_hours": 1
+          },
+          {
+            "subject_code": "IT 204",
+            "subject_name": "E-Commerce",
+            "credit_hours": 3
+          }
+        ],
+        "7": [
+          {
+            "subject_code": "Specialization",
+            "subject_name": "Specialization course 1",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "Specialization",
+            "subject_name": "Specialization course 2",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "Specialization",
+            "subject_name": "Specialization course 3",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT 239",
+            "subject_name": "Business Ethics and Corporate Governance",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "PRJ 350",
+            "subject_name": "Summer Project",
+            "credit_hours": 3
+          }
+        ],
+        "8": [
+          {
+            "subject_code": "Specialization",
+            "subject_name": "Specialization course 4",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "Specialization",
+            "subject_name": "Specialization course 5",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "Specialization",
+            "subject_name": "Specialization course 6",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT 240",
+            "subject_name": "Strategic Management",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT 350",
+            "subject_name": "Internship",
+            "credit_hours": 3
+          }
+        ]
+      },
+      "specialization_course_note": "Students choose six courses from their selected specialization area across semesters 7 and 8. Individual specialization course lists are not expanded in the semester rows."
+    },
+    "BBM": {
+      "curriculum_reference": "Tribhuvan University (student-collected list, not yet verified)",
+      "specialization_type": "focus_areas",
+      "semesters": {
+        "1": [
+          {
+            "subject_code": "ECO 203",
+            "subject_name": "Microeconomics for Business",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "ENG 201",
+            "subject_name": "English I",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT 231",
+            "subject_name": "Foundation of Business Management",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MTH 201",
+            "subject_name": "Business Mathematics I",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "SOC 203",
+            "subject_name": "Sociology for Business Management",
+            "credit_hours": 3
+          }
+        ],
+        "2": [
+          {
+            "subject_code": "ACC 201",
+            "subject_name": "Financial Accounting",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "ECO 204",
+            "subject_name": "Macroeconomics for Business",
+            "credit_hours": 2
+          },
+          {
+            "subject_code": "ECO 205",
+            "subject_name": "Seminar on Contemporary Issues of Macro Economics",
+            "credit_hours": 1
+          },
+          {
+            "subject_code": "ENG 202",
+            "subject_name": "English II",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MTH 202",
+            "subject_name": "Business Mathematics II",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT 232",
+            "subject_name": "Leadership and Organizational Behavior",
+            "credit_hours": 2
+          },
+          {
+            "subject_code": "MGT 233",
+            "subject_name": "Seminar on Leadership and Organizational Behavior",
+            "credit_hours": 1
+          }
+        ],
+        "3": [
+          {
+            "subject_code": "ACC 202",
+            "subject_name": "Cost and Management Accounting",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "ENG 203",
+            "subject_name": "Business Communication",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "FIN 206",
+            "subject_name": "Fundamentals of Finance",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "SOC 204",
+            "subject_name": "Nepalese History and Politics",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "STT 201",
+            "subject_name": "Business Statistics",
+            "credit_hours": 3
+          }
+        ],
+        "4": [
+          {
+            "subject_code": "MGT 234",
+            "subject_name": "Legal Environment for Business in Nepal",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "FIN 207",
+            "subject_name": "Financial Management",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "PSY 202",
+            "subject_name": "Psychology",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "ACC 204",
+            "subject_name": "Taxation and Auditing",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "RCH 201",
+            "subject_name": "Business Research Methods",
+            "credit_hours": 3
+          }
+        ],
+        "5": [
+          {
+            "subject_code": "MKT 201",
+            "subject_name": "Fundamentals of Marketing",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT 205",
+            "subject_name": "Operations Management",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "FIN 208",
+            "subject_name": "Financial Markets and Services",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "IT 231",
+            "subject_name": "IT and Application",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "Focus Area I",
+            "subject_name": "Focus Area I (specialization course)",
+            "credit_hours": 3
+          }
+        ],
+        "6": [
+          {
+            "subject_code": "IT 232",
+            "subject_name": "Database Management System",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT 236",
+            "subject_name": "Business Environment",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT 237",
+            "subject_name": "Entrepreneurship and Business Resource Mapping",
+            "credit_hours": 2
+          },
+          {
+            "subject_code": "MGT 238",
+            "subject_name": "Practicum on Business Plan",
+            "credit_hours": 1
+          },
+          {
+            "subject_code": "Focus Area II",
+            "subject_name": "Focus Area II (specialization course)",
+            "credit_hours": 3
+          }
+        ],
+        "7": [
+          {
+            "subject_code": "Elective I",
+            "subject_name": "Elective I",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "Focus Area III",
+            "subject_name": "Focus Area III (specialization course)",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "Focus Area IV",
+            "subject_name": "Focus Area IV (specialization course)",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "IT 204",
+            "subject_name": "E-commerce",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT 239",
+            "subject_name": "Business Ethics and Corporate Governance",
+            "credit_hours": 3
+          }
+        ],
+        "8": [
+          {
+            "subject_code": "MGT 240",
+            "subject_name": "Strategic Management",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "Elective II",
+            "subject_name": "Elective II",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "Elective III",
+            "subject_name": "Elective III",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "Focus Area V",
+            "subject_name": "Focus Area V (specialization course)",
+            "credit_hours": 3
+          },
+          {
+            "subject_code": "MGT 350 / PRJ 351",
+            "subject_name": "Internship with Report / Summer Project",
+            "credit_hours": 6
+          }
+        ]
+      },
+      "focus_areas": [
+        "Bank Operations and Cooperative Management",
+        "Sales and Marketing",
+        "Insurance and Risk Management",
+        "Entrepreneurship and Enterprise Development"
+      ],
+      "total_credits_reference": 120
+    },
+    "BBA-F": {
+      "curriculum_reference": "TU Finance curriculum reference; semester subject codes were not fully captured in the prior extraction.",
+      "specialization_type": "concentrations",
+      "semesters": {},
+      "previously_collected_semester_subject_names": {
+        "1": [
+          "Principles of Management",
+          "Microeconomics",
+          "Applied Mathematics for Business",
+          "Business English",
+          "Fundamentals of IT"
+        ],
+        "2": [
+          "Organizational Behavior",
+          "Financial Accounting",
+          "Macroeconomics",
+          "Business Statistics",
+          "Business Communication"
+        ],
+        "3": [
+          "Financial Management",
+          "Cost and Management Accounting",
+          "Human Resource Management",
+          "Basic Psychology",
+          "Introductory Database"
+        ],
+        "4": [
+          "Corporate Finance",
+          "Financial Markets and Institutions",
+          "Fundamentals of Marketing",
+          "Operations Management",
+          "Management Information System"
+        ],
+        "5": [
+          "Business Research Methods",
+          "Fundamentals of Investment",
+          "Business and Financial Law",
+          "Business and Society",
+          "Entrepreneurship and Small Business Management"
+        ],
+        "6": [
+          "Marketing of Financial Services",
+          "Taxation and Auditing",
+          "Municipal Finance",
+          "Fundamentals of Financial Derivatives",
+          "Project Work"
+        ],
+        "7": [
+          "Business Strategy",
+          "Concentration I",
+          "Concentration II",
+          "Elective I",
+          "Internship"
+        ],
+        "8": [
+          "Concentration III",
+          "Concentration IV (Research and Seminar)",
+          "Elective II",
+          "Elective III",
+          "Business Ethics and Corporate Governance"
+        ]
+      },
+      "data_status": "Subject names were previously collected, but exact codes and credit hours were not available in the conversation summary; they are not invented here."
+    },
+    "BSc Agriculture": {
+      "curriculum_reference": "Agriculture and Forestry University (student-collected list, not yet verified)",
+      "specialization_type": "subject_areas",
+      "semesters": {
+        "1": [
+          {
+            "subject_code": "PLB 111",
+            "subject_name": "Fundamentals of Genetics",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "HRT 111",
+            "subject_name": "Fundamentals of Horticulture",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "AGR 111",
+            "subject_name": "Fundamentals of Agronomy",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "AEC 111",
+            "subject_name": "Fundamentals of Economics",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "ABC 111",
+            "subject_name": "Agricultural Biochemistry",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "SSC 111",
+            "subject_name": "Fundamentals of Soil Science",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "ANS 111",
+            "subject_name": "Fundamentals of Livestock and Poultry Production Management",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "AQU 111",
+            "subject_name": "Fundamentals of Aquaculture",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "CCC 111",
+            "subject_name": "Physical Education and Yoga",
+            "credit_hours": "0+2"
+          }
+        ],
+        "2": [
+          {
+            "subject_code": "HRT 122",
+            "subject_name": "Fundamentals of Ornamental Horticulture",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "AGR 122",
+            "subject_name": "Fundamentals of Cereal Crop",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "AEC 122",
+            "subject_name": "Farm Management and Production Economics",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "SSC 122",
+            "subject_name": "Soil Fertility and Nutrient Management",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "ANS 122",
+            "subject_name": "Fundamentals of Animal Nutrition, Fodder Production and Pasture Management",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "PPH 121",
+            "subject_name": "Fundamentals of Crop Physiology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "ECO 121",
+            "subject_name": "Medicinal and Aromatic Plants",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "RUS 121",
+            "subject_name": "Fundamentals of Rural Sociology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "ASC 121",
+            "subject_name": "Agricultural Statistics and Computer Application",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "CCC 122",
+            "subject_name": "Physical Education, First Aid and Yoga Practices",
+            "credit_hours": "0+2"
+          }
+        ],
+        "3": [
+          {
+            "subject_code": "AMB 211",
+            "subject_name": "Fundamentals of Agricultural Microbiology",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "ECO 212",
+            "subject_name": "Fundamentals of Agroecology and Biodiversity",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "AEN 211",
+            "subject_name": "Fundamentals of Agrometeorology and Climate Change",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "ENT 211",
+            "subject_name": "Fundamentals of Entomology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "PLP 211",
+            "subject_name": "Fundamentals of Plant Pathology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "PLB 212",
+            "subject_name": "Fundamentals of Plant Breeding",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "AEC 213",
+            "subject_name": "Agribusiness, Marketing and Supply Chain Management",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "HRT 213",
+            "subject_name": "Fruit and Plantation Crop Production Technology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "AGR 213",
+            "subject_name": "Grain Legumes and Oil Seed Crops",
+            "credit_hours": "1+1"
+          }
+        ],
+        "4": [
+          {
+            "subject_code": "SSC 223",
+            "subject_name": "Soil Physics and Classification",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "HRT 224",
+            "subject_name": "Vegetable and Spice Crop Production Technology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "AGR 224",
+            "subject_name": "Commercial Crops",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "PLB 223",
+            "subject_name": "Molecular and Population Genetics",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "AEN 222",
+            "subject_name": "Farm Power and Machinery",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "ENT 222",
+            "subject_name": "Fundamentals and Practices of Insect Pest Management",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "PLP 222",
+            "subject_name": "Diseases of Field Crops and their Management",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "ANS 223",
+            "subject_name": "Animal Health, Breeding and Biosecurity",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "EXT 221",
+            "subject_name": "Fundamentals of Agricultural Extension Education",
+            "credit_hours": "2+1"
+          }
+        ],
+        "5": [
+          {
+            "subject_code": "SSC 314",
+            "subject_name": "Geoinformatics and Precision Agriculture",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "HRT 315",
+            "subject_name": "Postharvest Horticulture",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "AGR 315",
+            "subject_name": "Fundamentals of Weed Science and Management",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "AEN 313",
+            "subject_name": "Farm Structure and Survey",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "ENT 313",
+            "subject_name": "Economic Entomology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "PLP 313",
+            "subject_name": "Diseases of Horticultural Crops and their Management",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "EXT 312",
+            "subject_name": "Agricultural Communication and Informatics",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "AEC 314",
+            "subject_name": "Natural Resource Economics",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "RAC 311",
+            "subject_name": "Regional Agriculture Course",
+            "credit_hours": "0+2"
+          },
+          {
+            "subject_code": "CCC 313",
+            "subject_name": "Soft Skills for Personality Development",
+            "credit_hours": "0+2"
+          }
+        ],
+        "6": [
+          {
+            "subject_code": "SSC 324",
+            "subject_name": "Soil Conservation and Watershed Management",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "HRT 325",
+            "subject_name": "Agroforestry",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "AGR 326",
+            "subject_name": "Seed Science and Technology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "AEN 324",
+            "subject_name": "Principles and Practices of Farm Water Management",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "PLB 324",
+            "subject_name": "Biotechnology in Crop Improvement",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "ENT 324",
+            "subject_name": "Industrial Entomology",
+            "credit_hours": "1+2"
+          },
+          {
+            "subject_code": "EXT 323",
+            "subject_name": "Social Mobilization and Community Development",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "AEC 325",
+            "subject_name": "Research Methods and Agricultural Project Planning",
+            "credit_hours": "2+1"
+          }
+        ],
+        "7": [
+          {
+            "subject_code": "HRT 417",
+            "subject_name": "Protected Horticulture",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "AGR 417",
+            "subject_name": "Rainfed Agriculture",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "EXT 414",
+            "subject_name": "Entrepreneurship Development and Business Communication",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "PLB 415",
+            "subject_name": "Resilience Breeding",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "FSN 411",
+            "subject_name": "Food Science and Nutrition",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "AEC 416",
+            "subject_name": "Nepalese Agriculture Policies, Planning and International Trade",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "ECO 413",
+            "subject_name": "Ecological Agriculture",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "PLP 414",
+            "subject_name": "Mushroom Cultivation",
+            "credit_hours": "1+1"
+          },
+          {
+            "subject_code": "RUS 412",
+            "subject_name": "Gender and Agrarian Society",
+            "credit_hours": "1+0"
+          }
+        ],
+        "8": [
+          {
+            "subject_code": "LEE 421",
+            "subject_name": "Learning for Entrepreneurial Experience",
+            "credit_hours": "0+10"
+          }
+        ]
+      },
+      "known_subject_areas": [
+        "Agronomy",
+        "Horticulture",
+        "Plant Breeding and Genetics",
+        "Plant Pathology",
+        "Entomology",
+        "Soil Science",
+        "Agricultural Economics",
+        "Agricultural Extension",
+        "Agricultural Engineering",
+        "Animal Science",
+        "Agricultural Biotechnology"
+      ]
+    },
+    "BSc Forestry": {
+      "curriculum_reference": "Agriculture and Forestry University (student-collected list, not yet verified)",
+      "specialization_type": "subject_areas",
+      "semesters": {
+        "1": [
+          {
+            "subject_code": "BSH 101",
+            "subject_name": "Principles of Cytology, Genetics and Breeding",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "BSH 102",
+            "subject_name": "Communicational and Technical English",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "BSH 103",
+            "subject_name": "Introductory Economics",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "BSH 104",
+            "subject_name": "Social Science for Forestry",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "BSH 105",
+            "subject_name": "Forest Law and Policy",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "BSH 106",
+            "subject_name": "Principles and Practices of Office Management",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "SFB 101",
+            "subject_name": "Principles and Practices of Silviculture",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "WPR 101",
+            "subject_name": "Wildlife Biology",
+            "credit_hours": "2+0"
+          }
+        ],
+        "2": [
+          {
+            "subject_code": "FPU 101",
+            "subject_name": "Wood Anatomy",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "FSE 101",
+            "subject_name": "Forestry Surveying",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "BSH 107",
+            "subject_name": "Tree Physiology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "WP 102",
+            "subject_name": "Wildlife and Ecotourism Management",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "SFB 102",
+            "subject_name": "Dendrology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "NRM 101",
+            "subject_name": "Forest Extension",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "SWM 101",
+            "subject_name": "Introductory Soil Science",
+            "credit_hours": "2+1"
+          }
+        ],
+        "3": [
+          {
+            "subject_code": "BSH 201",
+            "subject_name": "Plant Biochemistry and Biotechnology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "FPU 201",
+            "subject_name": "Harvesting and Logging",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "WPR 201",
+            "subject_name": "Wildlife Conservation",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "SWM 201",
+            "subject_name": "Fundamentals of Geology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "FSE 201",
+            "subject_name": "Forest Engineering",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "NRM 201",
+            "subject_name": "Principles of Forest Economics",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "SFB 201",
+            "subject_name": "Silvicultural Systems",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "NRM 202",
+            "subject_name": "Forest Mensuration and Biometrics",
+            "credit_hours": "2+1"
+          }
+        ],
+        "4": [
+          {
+            "subject_code": "FPU 202",
+            "subject_name": "Medicinal and Aromatic Plants",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "WPR 202",
+            "subject_name": "Protected Area Management",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "NRM 203",
+            "subject_name": "Forest Management",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "SFB 201",
+            "subject_name": "Forest Ecology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "SFB 202",
+            "subject_name": "Agroforestry Systems and Management",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "SFB 203",
+            "subject_name": "Forest Protection",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "SWM 202",
+            "subject_name": "Forest Hydrology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "FT 201",
+            "subject_name": "Field Training",
+            "credit_hours": "0+2"
+          }
+        ],
+        "5": [
+          {
+            "subject_code": "FPU 301",
+            "subject_name": "Wood Products and Utilization",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "WPR 301",
+            "subject_name": "Tourism and Recreation",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "NRM 301",
+            "subject_name": "Rangeland Management",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "FPU 302",
+            "subject_name": "Ethnobotany",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "EES 301",
+            "subject_name": "Fire Ecology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "FSE 301",
+            "subject_name": "Soil and Water Conservation Engineering",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "BSH 301",
+            "subject_name": "Elementary Statistics and Computer Application",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "SFB 301",
+            "subject_name": "Nursery Management",
+            "credit_hours": "2+1"
+          }
+        ],
+        "6": [
+          {
+            "subject_code": "FPU 303",
+            "subject_name": "Wood Science and Technology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "FSE 302",
+            "subject_name": "Remote Sensing and Air Photo Interpretation",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "NRM 302",
+            "subject_name": "Forest Business Management",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "NRM 303",
+            "subject_name": "Community Forestry and Governance",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "EES 302",
+            "subject_name": "Mountain Ecology",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "EES 303",
+            "subject_name": "Biodiversity Conservation",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "SWM 301",
+            "subject_name": "Watershed Management",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "FT 301",
+            "subject_name": "Field Training",
+            "credit_hours": "0+2"
+          }
+        ],
+        "7": [
+          {
+            "subject_code": "BSH 401",
+            "subject_name": "Entrepreneurship Development and Communication Skill",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "NRM 401",
+            "subject_name": "Experimental Design and Statistical Analysis",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "FPU 401",
+            "subject_name": "Utilization of Non-Timber Forest Products",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "EES 401",
+            "subject_name": "Environmental Science",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "EES 402",
+            "subject_name": "Ecosystem Services and Climate Change",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "NRM 402",
+            "subject_name": "Natural Resource Economics",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "SFB 401",
+            "subject_name": "Silviculture of Nepalese Tree",
+            "credit_hours": "2+0"
+          },
+          {
+            "subject_code": "FSE 401",
+            "subject_name": "GIS in NRM",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "FT 401",
+            "subject_name": "Field Training",
+            "credit_hours": "0+3"
+          }
+        ],
+        "8": [
+          {
+            "subject_code": "EES 403",
+            "subject_name": "Global Environmental Change",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "SWM 401",
+            "subject_name": "Soil Survey and Degraded Land Management",
+            "credit_hours": "2+1"
+          },
+          {
+            "subject_code": "PP 401",
+            "subject_name": "Project Paper/LEE",
+            "credit_hours": "0+6"
+          },
+          {
+            "subject_code": "SM 401",
+            "subject_name": "Seminar",
+            "credit_hours": "0+1"
+          }
+        ]
+      },
+      "known_subject_areas": [
+        "Silviculture and Forest Biology",
+        "Natural Resource Management",
+        "Forest Products Utilization",
+        "Soil and Watershed Management",
+        "Forest Survey and Engineering",
+        "Wildlife and Protected Reserve",
+        "Ecology and Environmental Science",
+        "Basic Science and Humanities"
+      ]
+    }
+  },
+  "data_quality_notes": [
+    "This file reflects information collected in the conversation and is not a verified official curriculum database.",
+    "The BCA source summary stated 130 official credits while the listed course credits add to 131; both figures are retained for transparency.",
+    "The BBA-F semester subject names are retained separately because exact subject codes and credit hours were not captured.",
+    "Elective and specialization descriptions are guidance/reference data and may vary by curriculum version."
+  ]
+}

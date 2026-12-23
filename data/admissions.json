@@ -1,0 +1,91 @@
+{
+  "source": "vitriol_college_guide_chatbot_project",
+  "last_updated": "2026-12-22",
+  "admission_process": [
+    "Meet the academic eligibility requirements for the selected program.",
+    "Apply for and take the applicable entrance examination.",
+    "Qualify according to the entrance examination and merit-list process.",
+    "Complete document verification.",
+    "Pay the required fees and complete admission formalities before the deadline."
+  ],
+  "general_required_documents": [
+    "SEE marksheet",
+    "SEE character certificate",
+    "Grade 11 transcript",
+    "Grade 12 transcript",
+    "Grade 11 character certificate",
+    "Grade 12 character certificate",
+    "Citizenship certificate",
+    "Entrance examination admit card",
+    "Entrance examination scorecard",
+    "Passport-size photographs",
+    "Migration certificate",
+    "Provisional certificate"
+  ],
+  "eligibility_by_program": {
+    "BSc CSIT": {
+      "academic_requirement": [
+        "10+2 Science or an accepted equivalent qualification.",
+        "Physics and Mathematics should each have 100 full marks.",
+        "The reference criteria specify at least grade C in all subjects or second division, as applicable."
+      ],
+      "entrance_requirement": "Must pass the applicable entrance examination.",
+      "reference_basis": "TU-style reference criteria supplied for this project."
+    },
+    "BCA": {
+      "academic_requirement": [
+        "For applicants who passed from 2079 BS onward: at least D in each subject in Grades 11 and 12 and a CGPA of at least 1.8; OR",
+        "Second division in 10+2, PCL, or an equivalent qualification in any discipline."
+      ],
+      "entrance_requirement": "Must pass the applicable entrance examination.",
+      "reference_basis": "TU-style reference criteria supplied for this project."
+    },
+    "BBA": {
+      "academic_requirement": [
+        "At least D in theory and C in practical subjects in Grades 11 and 12, with a CGPA of at least 1.8; OR",
+        "Second division in 10+2, PCL, or an equivalent qualification."
+      ],
+      "entrance_requirement": "Must meet the applicable CMAT and admission process requirements.",
+      "reference_basis": "TU Faculty of Management-style reference criteria supplied for this project."
+    },
+    "BBM": {
+      "academic_requirement": [
+        "At least D in theory and C in practical subjects in Grades 11 and 12, with a CGPA of at least 1.8; OR",
+        "Second division in 10+2, PCL, or an equivalent qualification."
+      ],
+      "entrance_requirement": "Must meet the applicable CMAT and admission process requirements.",
+      "reference_basis": "TU Faculty of Management-style reference criteria supplied for this project."
+    },
+    "BBA-F": {
+      "academic_requirement": [
+        "At least D in theory and C in practical subjects in Grades 11 and 12, with a CGPA of at least 1.8; OR",
+        "Second division in 10+2, PCL, or an equivalent qualification."
+      ],
+      "entrance_requirement": "Must meet the applicable CMAT and admission process requirements.",
+      "reference_basis": "TU Faculty of Management-style reference criteria supplied for this project."
+    },
+    "BSc Agriculture": {
+      "academic_requirement": [
+        "10+2 Science or an accepted equivalent qualification.",
+        "At least 40% aggregate or CGPA 2.00.",
+        "Required English, Physics, Chemistry, and Biology subjects, with at least C in theory and practical components as applicable."
+      ],
+      "entrance_requirement": "Must pass the applicable agriculture entrance examination.",
+      "reference_basis": "AFU-style reference criteria supplied for this project."
+    },
+    "BSc Forestry": {
+      "academic_requirement": [
+        "10+2 Science or an accepted equivalent qualification.",
+        "At least 40% aggregate or CGPA 2.00.",
+        "Required English, Physics, Chemistry, and Biology subjects, with at least C in theory and practical components as applicable."
+      ],
+      "entrance_requirement": "Must pass the applicable forestry entrance examination.",
+      "reference_basis": "AFU-style reference criteria supplied for this project."
+    }
+  },
+  "important_guidance": [
+    "Admission is subject to eligibility, entrance results, merit-list position, document verification, seat availability, and completion of formalities.",
+    "Applicants should follow the latest official admission notice for deadlines, entrance procedures, and document requirements.",
+    "The eligibility descriptions in this file are project reference summaries and should not be presented as independently verified current official rules."
+  ]
+}
