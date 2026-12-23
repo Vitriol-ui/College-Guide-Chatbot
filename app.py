@@ -56,6 +56,10 @@ def too_many(error):
 def home():
     return render_template("index.html")
 
+# Health check
+@app.route("/health", methods=["GET"])
+def health():
+    return jsonify({"status": "healthy"}), 200
 
 @app.route("/api/chat", methods=["POST"])
 @limiter.limit("45 per minute")

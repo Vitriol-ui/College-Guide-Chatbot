@@ -1,6 +1,13 @@
-cat > .dockerignore << 'EOF'
-.venv
-__pycache__
+.git/
+.github/
+.vscode/
+__pycache__/
+*.py[cod]
+*.log
 .env
-.git
-EOF
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+README.md
