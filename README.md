@@ -64,7 +64,7 @@ Restart the app after editing any file in `data/`.
 
 ## Developer
 
-Vitriol College Guide Chatbot
+Vitriol College Guide Chatbot,Shusam Shrestha
 
 ## License
 
